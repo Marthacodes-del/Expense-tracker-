@@ -1,0 +1,217 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: "Poppins", sans-serif; }
+
+/* Body */
+body {
+  background: #f3fdfa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+header h1 {
+  font-size: 2rem;
+  color: #0a7c6e;
+}
+header p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Expense Form */
+.expense-form form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.expense-form input,
+.expense-form select,
+.expense-form button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d3eae4;
+}
+.expense-form button {
+  background: #0a7c6e;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.expense-form button:hover {
+  background: #08917d;
+}
+
+/* Expense List */
+.expense-list h2 {
+  margin-bottom: 10px;
+  color: #0a7c6e;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.filters input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d3eae4;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e9f7f4;
+}
+th {
+  background: #0a7c6e;
+  color: #fff;
+}
+td button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+.edit-btn {
+  background: #ffd54f;
+  color: #222;
+}
+.delete-btn {
+  background: #ef5350;
+  color: #fff;
+}
+
+/* Summary */
+.summary h2 {
+  margin-bottom: 10px;
+  color: #0a7c6e;
+}
+.summary p {
+  margin-bottom: 10px;
+}
+.progress-bar {
+  height: 14px;
+  background: #e0f4f0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+#progressFill {
+  height: 100%;
+  width: 0;
+  background: #0a7c6e;
+  transition: width 0.4s ease;
+}
+.chart-container {
+  margin-top: 20px;
+  text-align: center;
+}
+.chart-container canvas {
+  max-width: 400px;
+  width: 100%;
+  height: 300px !important;
+}
+
+/* Extra Buttons */
+.card button {
+  margin-right: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+#darkModeToggle {
+  background: #0a7c6e;
+  color: #fff;
+}
+#clearAll {
+  background: #ef5350;
+  color: #fff;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+}
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #0a1f1d;
+  color: #e8fdf9;
+}
+body.dark .card {
+  background: #102422;
+}
+body.dark th {
+  background: #0a7c6e;
+}
+body.dark input,
+body.dark select {
+  background: #1a3835;
+  color: #e8fdf9;
+  border: 1px solid #0a7c6e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .expense-form form {
+    flex-direction: column;
+  }
+  .filters {
+    flex-direction: column;
+  }
+  .chart-container canvas {
+    max-width: 100%;
+    height: 250px !important;
+  }
+}
